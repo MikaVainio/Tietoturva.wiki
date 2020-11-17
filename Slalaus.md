@@ -1,0 +1,5 @@
+# Salakirjoitustyypit
+Salakirjoitustekniikat voidaan karkeasti jakaa kahteen päätyyppiin: salaisen avaimen (secret key) ja julkisen avaimen (public key) tekniikoihin. Perinteinen salakirjoitus on käyttänyt salaisen avaimen menetelmää. Sen ongelmana on kuitenkin salausavainten turvallisen jakelun järjestäminen. Tästä syystä tavallisessa liiketoiminnassa käytetään nykyisin pääasiassa julkisen avaimen salausta.
+
+## Salaisen avaimen salaus
+Salausfunktiona käytetään perinteistä kahdensuuntaista funktiota. Funktiolla tehdään salaus (encrypt) ja sen käänteisfunktiolla tehdään salauksen purkaminen (decrypt). Yksinkertaisin esimerkki lienee antiikin roomalaisten käyttämä Caesar-salaus. Salauksessa kirjaimia siirrettiin aakkosissa eteenpäin avaimen verran. Esim. salattaessa A -> C, jolloin funktiona on yhteenlasku ja avaimena 2. Purettaessa salakirjoitettu viestiä (crypto text) takaisin selkokieliseksi (plain text) käytetään yhteenlaskun käänteisfunktiota 
