@@ -35,3 +35,4 @@ public
 	rule family="ipv4" source address="172.16.0.0/12" drop
 	rule family="ipv4" source address="10.0.0.0/8" drop
 ```
+`rich rules`-säännössä kielletään `public`-verkosta liikenne intranet-osoitteista. Lisäksi olisi hyvä kietää liikenne muistakin erikoiskäyttöön varatuista IP-osoitteista eli ns. [bogon](https://ipinfo.io/bogon)-verkoista
