@@ -38,5 +38,11 @@ public
 `rich rules`-säännössä kielletään `public`-verkosta liikenne intranet-osoitteista. Lisäksi olisi hyvä kietää liikenne muistakin erikoiskäyttöön varatuista IP-osoitteista eli ns. [bogon](https://ipinfo.io/bogon)-verkoista.
 
 ### Reitityksen toteutus
+Reititys totetutetaan luomalla sallivat säännöt verkkokorttien välille. Esim. sisäverkosta DMZ-verkkoon reititys määritellään seuraavasti:
+
+```
+firewall-cmd --permanent --direct --add-rule ipv4 filter FORWARD 0 -i ens37 -o ens38 -j ACCEPT
+```
+
 ## OPNsense-palomuuri
 OPNsense on FreeBSD-käyttöjärjestelmän päälle rakennettu palomuuri. Se voidaan asentaa useammalle laitealustalle tai käyttää sitä pilvipalveluiden suojaamiseen. Ratkaisu toimii myös virtualisoituna. 
