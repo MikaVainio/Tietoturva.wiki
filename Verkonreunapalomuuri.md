@@ -1,4 +1,4 @@
-# Suunnitelma testiverkosta
+# Suunnitelma 1. testiverkosta
 Palomuuria ja konfiguraatioita testataan verkossa, joka on kuvattu alla:
 ![Verkonreunapalomuurin verkot](https://github.com/MikaVainio/Tietoturva/blob/master/Docs/Pics/Verkonreunapalomuuri.png)
 
@@ -43,10 +43,11 @@ Reititys totetutetaan luomalla sallivat säännöt verkkokorttien välille. Esim
 ```
 firewall-cmd --permanent --direct --add-rule ipv4 filter FORWARD 0 -i ens37 -o ens38 -j ACCEPT
 ```
-
+# Suunnitelma 2. testiverkosta
+Toisena testiverkkonan on OPNSense-palomuurin avulla luotu sisä- ulko- ja DMZ-verkosta koostuva kokonaisuus. Harjoitusverkko voidaan toteuttaa myös omaan kotiverkkoon joko virtualisoituna tai asentamalla vanhaan tietokoneeseen kolme verkkokorttia. 
 ## OPNsense-palomuuri
 OPNsense on FreeBSD-käyttöjärjestelmän päälle rakennettu palomuuri. Se voidaan asentaa useammalle laitealustalle tai käyttää sitä pilvipalveluiden suojaamiseen. Ratkaisu toimii myös virtualisoituna. 
 
-OPNsense-palomuurin verkko-asetukset ilmenevät seuraavasta kaaviosta:
+OPNsense-palomuurin verkkoasetukset ilmenevät seuraavasta kaaviosta. Kaaviossa käytetyt IP-osoitteet toimivat koulun ympäristössä. Kotona sillatun verkkokortin ja siihen liittyvän verkon IP-osoitteet on muutettava vastaamaan todellisen verkon määrityksiä. Koulun verkossa opettajan verkon osoitteet ovat osoitesarjaa `10.58.0.0/16` ja oppiskelijakoneiden osoitesarjaan `10.68.0.0` kuuluvia.
 
 ![Palomuurin verkkoliitynnät ja verkot](https://github.com/MikaVainio/Tietoturva/blob/master/Docs/Pics/OPNsenseVerkot.png)
