@@ -46,3 +46,7 @@ firewall-cmd --permanent --direct --add-rule ipv4 filter FORWARD 0 -i ens37 -o e
 
 ## OPNsense-palomuuri
 OPNsense on FreeBSD-käyttöjärjestelmän päälle rakennettu palomuuri. Se voidaan asentaa useammalle laitealustalle tai käyttää sitä pilvipalveluiden suojaamiseen. Ratkaisu toimii myös virtualisoituna. 
+
+OPNsense-palomuurin verkko-asetukset ilmenevät seuraavasta kaaviosta:
+
+![Palomuurin verkkoliitynnät ja verkot](https://github.com/MikaVainio/Tietoturva/blob/master/Docs/Pics/OPNsenseVerkot.png)
