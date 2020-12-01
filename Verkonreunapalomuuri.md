@@ -48,6 +48,8 @@ Toisena testiverkkonan on OPNSense-palomuurin avulla luotu sisä- ulko- ja DMZ-v
 ## OPNsense-palomuuri
 OPNsense on FreeBSD-käyttöjärjestelmän päälle rakennettu palomuuri. Se voidaan asentaa useammalle laitealustalle tai käyttää sitä pilvipalveluiden suojaamiseen. Ratkaisu toimii myös virtualisoituna. 
 
-OPNsense-palomuurin verkkoasetukset ilmenevät seuraavasta kaaviosta. Kaaviossa käytetyt IP-osoitteet toimivat koulun ympäristössä. Kotona sillatun verkkokortin ja siihen liittyvän verkon IP-osoitteet on muutettava vastaamaan todellisen verkon määrityksiä. Koulun verkossa opettajan verkon osoitteet ovat osoitesarjaa `10.58.0.0/16` ja oppiskelijakoneiden osoitesarjaan `10.68.0.0` kuuluvia.
+OPNsense-palomuurin verkkoasetukset ilmenevät seuraavasta kaaviosta. Kaaviossa käytetyt IP-osoitteet toimivat koulun ympäristössä. Kotona sillatun verkkokortin ja siihen liittyvän verkon IP-osoitteet on muutettava vastaamaan todellisen verkon määrityksiä. Koulun verkossa opettajan verkon osoitteet ovat osoitesarjaa `10.58.0.0/16` ja oppiskelijakoneiden osoitesarjaan `10.68.0.0/16` kuuluvia.
 
 ![Palomuurin verkkoliitynnät ja verkot](https://github.com/MikaVainio/Tietoturva/blob/master/Docs/Pics/OPNsenseVerkot.png)
+
+Kuvassa Intranet-verkon työasemalla on vielä kiinteä IP-osoite. DHCP-palvelimen käyttöönoton jälkeen koneen asetuksissa otettiin käyttöön automaattiset IP-asetukset.
