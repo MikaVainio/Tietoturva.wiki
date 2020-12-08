@@ -28,6 +28,8 @@ Luo hakemisto `Tietokantaprojekti` AD-koneen levylle ja anna Tukipalvelut-ryhmä
 Asenna OPNSense harjoitusverkkoon uusi `CentOS 8` - `NGINX` web-palvelin. Siitä tulee julkinen www-palvelin. Dokumentoi palvelimen asetukset ja laadi yleisohje CentOS 8 NGINX -palvelimen ylläpitäjälle siitä, miten hän suorittaa ohjelmistopäivitysten tarkistuksen ja asentamisen. Ohjeessa on oltava vähintään CentOS:n ja Open VM Tools -ohjelmien päivitysohjeet.
 ![Näytön verkkoympäristö](https://github.com/MikaVainio/Tietoturva/blob/master/Docs/Pics/nayttoverkko.png)
 
+> ⚠️ Kaavion ulkoverkon (WAN) osoitteet ovat koulussa tehtyjen asetusten mukaisia (Opekoneessa). Kotiverkossa osoitteet ovat jokaisella erilaisia.
+
 ## Tehtävä 3
 Laadi suunnitelma ja ohje siitä, miten Windows-pohjainen SQL Server tietokanta varmistetaan. Käytössäsi on nauharobotti, joka käyttää n. 6 h täysvarmistuksen tekemiseen. Päivittäin uusia varmistettavia tietoja syntyy niin paljon, että muutosten inkrementaalivarmistukseen kuluu noin tunti.
 
