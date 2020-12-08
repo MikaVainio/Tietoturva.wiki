@@ -21,7 +21,7 @@ Tutkinnon perusteissa teoreettinen osaaminen koostuu seuraavista asioista (kiite
 Osoitat osaamisesi tekemällä seuraavat tehtävät. Arvioinnissa itsenäisyys ja omatoimisuus ratkaisevat. Kysyä saa ja voit käyttää internetin tietolähteitä. Tiedon hakeminen ja asiantuntijoiden käyttäminen ovat osa ammattilaisen toimintaa, mutta perusasiat on hallittava ilman muiden apua.
 
 ## Tehtävä 1
-Luo hakemistopalveluun uudet käyttäjät ja ryhmät, joiden tiedot löytyvät [Excel-taulukosta](https://github.com/MikaVainio/Tietoturva/blob/master/K%C3%A4ytt%C3%A4j%C3%A4t.xlsx) `Käyttäjät.xls`
+Luo hakemistopalveluun uudet käyttäjät ja ryhmät, joiden tiedot löytyvät [Excel-taulukosta](https://github.com/MikaVainio/Tietoturva/blob/master/K%C3%A4ytt%C3%A4j%C3%A4t.xlsx) `Käyttäjät.xlsx`
 Luo hakemisto `Tietokantaprojekti` AD-koneen levylle ja anna Tukipalvelut-ryhmän jäsenille luku-, kirjoitus- ja muokkausoikeudet (ei poisto-oikeutta). Dokumentoi tehdyt käyttäjätilit, ryhmät ja hakemisto-oikeudet.
 
 ## Tehtävä 2
