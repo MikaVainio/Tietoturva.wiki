@@ -21,7 +21,7 @@ Tutkinnon perusteissa teoreettinen osaaminen koostuu seuraavista asioista (kiite
 Osoitat osaamisesi tekemällä seuraavat tehtävät. Arvioinnissa itsenäisyys ja omatoimisuus ratkaisevat. Kysyä saa ja voit käyttää internetin tietolähteitä. Tiedon hakeminen ja asiantuntijoiden käyttäminen ovat osa ammattilaisen toimintaa, mutta perusasiat on hallittava ilman muiden apua.
 
 ## Tehtävä 1
-Luo hakemistopalveluun uudet käyttäjät ja ryhmät, joiden tiedot löytyvät Excel-taulukosta `UusiOsasto.xls`
+Luo hakemistopalveluun uudet käyttäjät ja ryhmät, joiden tiedot löytyvät [Excel-taulukosta](https://github.com/MikaVainio/Tietoturva/blob/master/K%C3%A4ytt%C3%A4j%C3%A4t.xlsx) `Käyttäjät.xls`
 Luo hakemisto `Tietokantaprojekti` AD-koneen levylle ja anna Tukipalvelut-ryhmän jäsenille luku-, kirjoitus- ja muokkausoikeudet (ei poisto-oikeutta). Dokumentoi tehdyt käyttäjätilit, ryhmät ja hakemisto-oikeudet.
 
 ## Tehtävä 2
@@ -40,7 +40,7 @@ Skannaa `DMZ`-verkon avoimet portit ja dokumentoi tulokset
 Tee DNS-osoitetietue web-palvelimelle. Muodosta siihen yhteys `TurvaTA`-koneesta nimen perusteella ja kaappaa nimenselvitysliikenne `Wireshark`-ohjelmalla. Dokumentoi kaappaamasi paketit.
 
 ## Tehtävä 7
-Toimita edellisissä tehtävissä laatimasi dokumentit salattuna opettajalle. Opettajan julkinen avain löytyy täältä.
+Toimita edellisissä tehtävissä laatimasi dokumentit salattuna opettajalle. Opettajan  [julkinen avain](https://github.com/MikaVainio/Tietoturva/blob/master/Julkinenavain.txt) on tallennettu Code-sivulle.
 
 ## Tehtävä 8
 Kerro, miten olet suojannut oman langattoman verkkosi. Olisiko mahdollista parantaa sen suojausta edelleen (miten)?
