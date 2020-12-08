@@ -22,7 +22,7 @@ Osoitat osaamisesi tekemällä seuraavat tehtävät. Arvioinnissa itsenäisyys j
 
 ## Tehtävä 1
 Luo hakemistopalveluun uudet käyttäjät ja ryhmät, joiden tiedot löytyvät Excel-taulukosta `UusiOsasto.xls`
-Luo hakemisto `Tietokantaprojekti` AD-koneen levylle ja anna Tukipalvelut-ryhmän jäsenille luku-, kirjoitus- ja muokkausoikeudet (ei poisto-oikeutta).
+Luo hakemisto `Tietokantaprojekti` AD-koneen levylle ja anna Tukipalvelut-ryhmän jäsenille luku-, kirjoitus- ja muokkausoikeudet (ei poisto-oikeutta). Dokumentoi tehdyt käyttäjätilit, ryhmät ja hakemisto-oikeudet.
 
 ## Tehtävä 2
 Asenna OPNSense harjoitusverkkoon uusi `CentOS 8` - `NGINX` web-palvelin. Siitä tulee julkinen www-palvelin. Dokumentoi palvelimen asetukset ja laadi yleisohje CentOS 8 NGINX -palvelimen ylläpitäjälle siitä, miten hän suorittaa ohjelmistopäivitysten tarkistuksen ja asentamisen. Ohjeessa on oltava vähintään CentOS:n ja Open VM Tools -ohjelmien päivitysohjeet.
@@ -49,5 +49,5 @@ Kerro, miten olet suojannut oman langattoman verkkosi. Olisiko mahdollista paran
 Urheiluseuran pitäisi laatia julkinen henkilörekisteriseloste pelaajarekisteristä. Rekisteri sisältää nimi- ja yhteystiedot, sukupuolen ja erilaisia urheilusuorituksiin liittyviä tietoja, kuten ennätyksiä ja sijoituksia kisoissa. Hae rekisteriselosteen malli verkosta ja tee siitä urheiluseuralle rekisteriseloste.
 
 ## Tehtävä 10
-Jos verkkomme olisi toteutettu virtualisoinnin sijaan fyysisillä laitteilla, mitkä riskit voisivat johtaa käytettävyyden menetykseen. Mainitse vähintään 10 riskiä ja arvioi kuinka todennäköisiä ne olisivat aikaperspektiivillä 0 - 5 vuotta. Laadi taulukko vastauksista.
+Jos verkkomme olisi toteutettu virtualisoinnin sijaan fyysisillä laitteilla, mitkä riskit voisivat johtaa käytettävyyden menetykseen. Mainitse vähintään 10 riskiä ja arvioi, kuinka todennäköisiä ne olisivat aikaperspektiivillä 0 - 5 vuotta. Laadi taulukko vastauksista.
 
